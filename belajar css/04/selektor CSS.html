@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contoh Semua Selektor CSS</title>
+  <style>
+    body {
+      background-color: #f5f5f5;
+      font-family: Arial, sans-serif;
+      padding: 20px;
+    }
+    .card {
+      background-color: white;
+      border-radius: 10px;
+      padding: 20px;
+      margin-bottom: 15px;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    }
+    #header {
+      background-color: #007bff;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      border-radius: 8px;
+      margin-bottom: 20px;
+    }
+    input[type="text"] {
+      border: 2px solid #007bff;
+      padding: 8px;
+      border-radius: 5px;
+      outline: none;
+      width: 100%;
+      margin-top: 10px;
+    }
+    * {
+      box-sizing: border-box;
+    }
+    button:hover {
+      background-color: #0056b3;
+      color: white;
+      cursor: pointer;
+    }
+
+    ul li:first-child {
+      font-weight: bold;
+      color: #007bff;
+    }
+
+    button {
+      background-color: #007bff;
+      color: white;
+      border: none;
+      padding: 10px 15px;
+      border-radius: 5px;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+<body>
+  <div id="header">
+    <h1>Contoh Semua Selektor CSS</h1>
+  </div>
+
+  <div class="card">
+    <h2>Selektor Class</h2>
+    <p>Ini contoh elemen dengan class <code>.card</code>.</p>
+  </div>
+
+  <div class="card">
+    <h2>Selektor Atribut</h2>
+    <input type="text" placeholder="Ketik sesuatu di sini...">
+  </div>
+
+  <div class="card">
+    <h2>Selektor Pseudo</h2>
+    <button>Klik Aku!</button>
+  </div>
+
+  <div class="card">
+    <h2>Selektor Tag dan Universal</h2>
+    <p>Semua elemen diatur agar box-sizing: border-box.</p>
+    <ul>
+      <li>Item pertama (Pseudo :first-child)</li>
+      <li>Item kedua</li>
+      <li>Item ketiga</li>
+    </ul>
+  </div>
+</body>
+</html>
